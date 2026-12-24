@@ -1,0 +1,27 @@
+[
+  {
+    "id": "CHANNEL_001",
+    "title": "Example Premium Channel",
+    "description": "Replace this example with your Telegram channel details.",
+    "thumb": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
+    "bot": "YourBotUsername",
+    "access_url": "",
+    "price": 500,
+    "currency": "LKR",
+    "period": "month",
+    "price_label": "",
+    "stars": null,
+    "label": "PREMIUM",
+    "labels": [
+      "HD Updates",
+      "Exclusive Access"
+    ],
+    "category": "Entertainment",
+    "features": [
+      "New posts regularly",
+      "Private channel access"
+    ],
+    "created": "2026-12-24T00:00:00.000Z",
+    "published": false
+  }
+]
