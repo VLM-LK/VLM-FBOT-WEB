@@ -1,0 +1,23 @@
+{
+  "bots": [
+    {
+      "id": "sample-bot-001",
+      "title": "VLM Sample Bot",
+      "description": "Example Telegram bot profile. Replace this record with your own bot details, commands, features and Telegram username.",
+      "thumb": "https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=900&q=85",
+      "username": "YourBotUsername",
+      "bot_link": "https://t.me/YourBotUsername",
+      "category": "Utility Bot",
+      "label": "BOT",
+      "labels": ["Telegram", "Automation", "Example"],
+      "features": ["Describe the bot's main feature here.", "Add supported commands or usage details.", "Link opens the bot directly in Telegram."],
+      "users_label": "Open on Telegram",
+      "created": "2026-12-24",
+      "files": [
+        {"type": "image", "thumb": "https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=900&q=85", "size": 0},
+        {"type": "image", "thumb": "https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=900&q=85", "size": 0}
+      ],
+      "published": true
+    }
+  ]
+}
