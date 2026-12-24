@@ -1,0 +1,26 @@
+{
+  "ads": [
+    {
+      "id": "sample-ad-01",
+      "name": "Example Partner",
+      "names": ["Example Partner", "Featured Service", "Recommended"],
+      "link": "https://example.com/",
+      "img": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900&q=85",
+      "details": "Replace this text with a short description of your website, product or Telegram channel. This local ad card is shown between content cards.",
+      "buttonText": "Visit website",
+      "alt": "Example partner advertisement",
+      "published": true
+    },
+    {
+      "id": "sample-ad-02",
+      "name": "Second Example Ad",
+      "names": ["Second Example Ad", "Partner Spotlight"],
+      "link": "https://example.org/",
+      "img": "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=900&q=85",
+      "details": "Another sample placement. Add as many ads as you need; the ad array automatically loops when the feed reaches its end.",
+      "buttonText": "Learn more",
+      "alt": "Second sample advertisement",
+      "published": true
+    }
+  ]
+}
