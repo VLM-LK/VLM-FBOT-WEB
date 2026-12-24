@@ -2,10 +2,25 @@
   {
     "id": "CHANNEL_001",
     "title": "Example Premium Channel",
-    "description": "Replace this example with your Telegram channel details.",
+    "description": "Example channel post with a cover image, membership pricing and a direct Telegram channel link. Replace these demo details with your own.",
+    "files": [
+      {
+        "file_id": "demo-channel-post-1",
+        "type": "image",
+        "thumb": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
+        "duration": null,
+        "size": 0
+      },
+      {
+        "file_id": "demo-channel-post-2",
+        "type": "video",
+        "thumb": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85",
+        "duration": 42,
+        "size": 52428800
+      }
+    ],
     "thumb": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
-    "bot": "YourBotUsername",
-    "access_url": "https://t.me/vlmmain",
+    "channel_link": "https://t.me/example_channel",
     "price": 500,
     "currency": "LKR",
     "period": "month",
@@ -22,6 +37,36 @@
       "Private channel access"
     ],
     "created": "2026-12-24T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "CHANNEL_002",
+    "title": "Example Stars Channel",
+    "description": "Second sample showing Telegram Stars pricing and a separate cover image.",
+    "files": [
+      {
+        "file_id": "demo-channel-post-3",
+        "type": "image",
+        "thumb": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85",
+        "duration": null,
+        "size": 0
+      }
+    ],
+    "thumb": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85",
+    "channel_link": "https://t.me/example_channel_two",
+    "stars": 250,
+    "period": "month",
+    "label": "STAR ACCESS",
+    "labels": [
+      "Members only",
+      "Weekly updates"
+    ],
+    "category": "Community",
+    "features": [
+      "Member-only posts",
+      "Direct Telegram access"
+    ],
+    "created": "2026-12-23T00:00:00.000Z",
     "published": true
   }
 ]
